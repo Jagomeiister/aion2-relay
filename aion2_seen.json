@@ -396,22 +396,7 @@
   "550ef02bfbd9"
  ],
  "schema": 2,
- "upcoming": {
-  "maint:202612020630": {
-   "start": 1796193000,
-   "tz": "JST",
-   "id": "2127719360626393360",
-   "handle": "AION2_JP",
-   "ranges": [
-    [
-     1796193000,
-     1796202000,
-     null
-    ]
-   ],
-   "reminded": 1796189445
-  }
- },
+ "upcoming": {},
  "feed_health": {
   "550ef02bfbd9": {
    "handle": "AION2_JP",
